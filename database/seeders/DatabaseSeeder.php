@@ -250,5 +250,7 @@ Staff: batch status and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
